@@ -1,3 +1,31 @@
+# PI-RAC — Partial Identification of Forecast Coverage and Comparative Efficiency Under Delayed and Informatively Missing Outcomes
+
+**Author:** Peter Sarpong · Independent Researcher
+
+This repository preserves the original RAAC benchmark and introduces PI-RAC (algorithm version 0.9.2), a major methodological revision for uncertainty quantification under delayed and informatively missing outcomes.
+
+## PI-RAC: current repository update
+
+- [Publication algorithms](pi-rac/algorithms.md): coverage-constrained paired score identification and unresolved-risk coverage control.
+- [Core identification functions](pi-rac/identification.py): extracted from the archived Stage 12D2 implementation; specialized to 90% interval scores and support [0,100].
+- [Scalability results](pi-rac/scalability_summary.csv): measured median runtimes, five repetitions per size, up to 100,000 unresolved outcomes.
+
+The theoretical framework provides sharp finite-population coverage and paired score bounds, an exact sorting-based coverage-constrained optimization algorithm, and deterministic issuance-prefix coverage control under correct known supports. The full computation takes O(R + U log(U+1)) time and O(U) additional memory. The archived scalability experiment took a median 2.10435 seconds for 100,000 unresolved outcomes on its execution host.
+
+## Findings and limitations
+
+In the internally frozen high-volatility moderate-MNAR simulation, protected calibration achieved 97.42% coverage but issued full-support intervals 80.16% of the time, failing the informativeness criterion. In retrospective US Census BTOS evaluation, population coverage bounds were 92.98–98.10%; paired coverage advantage over protected fixed calibration was 0.92–5.73 percentage points. Unconditional population score superiority was not identified. External adaptive conformal benchmarks are adaptations rather than exact canonical reproductions.
+
+The curated Stage 12D4A archive is prepared separately and remains subject to author rights and provenance clearance. It has not yet been uploaded to this repository. The new files above are a partial update, not the complete PI-RAC reproduction pipeline. The historical manuscript and figures remain excluded from this repository update. No new PI-RAC DOI has been verified.
+
+## Version history
+
+The existing v4.1.5 RAAC release and its DOI remain unchanged. The v5.0.0 tag was created before this PI-RAC file update; it should not be treated as containing the revised computational archive. Publish a subsequent version only after the complete intended files and citation metadata have been checked on the target commit.
+
+---
+
+## Historical RAAC documentation (preserved)
+
 # Release-Aware Adaptive Calibration Under Delayed Feedback
 
 **Author:** Peter Sarpong · **Affiliation:** Independent Researcher
