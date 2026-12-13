@@ -38,11 +38,11 @@ Expected reconstructed SHA-256: `caa35f168c978cef70b360a6bb170b75ae8d460c663e219
 
 The local curated archive contained 402 members and 401 checksum-manifest entries. Targeted author-side replay reproduced 19 numerical and graphical outputs byte for byte. All three binary parts and the two accompanying text files are confirmed present in the GitHub commit history; a fresh-clone reconstruction of the uploaded bytes has not yet been performed. This is not independent end-to-end reproduction. The archive retains processed empirical inputs; the two original historical workbooks are withheld, their exact first-publication numerical vintages remain unverified, and exact canonical external benchmark reproduction is incomplete.
 
-The curated archive is subject to author rights and provenance clearance. The historical MIT license applies to the original licensed code, not automatically to every component of the new mixed-content archive. Consult the archive's rights and provenance documentation. No new PI-RAC DOI has been verified.
+Original PI-RAC software and associated author-owned documentation are released under the MIT License; third-party materials retain their applicable rights. Historical archive provenance notes remain applicable. See [LICENSE](LICENSE). Consult the archive's rights and provenance documentation. No new PI-RAC DOI has been verified.
 
 ## Version history
 
-The existing v4.1.5 RAAC release and its DOI remain unchanged. The v5.0.0 tag was created before this PI-RAC file update; it should not be treated as containing the revised computational archive. The proposed corrected release is v5.0.1. Publish it from the updated main commit only after successful fresh-clone archive reconstruction and author clearance of redistribution and licensing. Historical releases and their version-specific DOIs remain unchanged.
+The existing v4.1.5 RAAC release and its DOI remain unchanged. The v5.0.0 tag was created before this PI-RAC file update; it should not be treated as containing the revised computational archive. The proposed corrected release is v5.0.1. Publish it from the updated main commit only after successful fresh-clone archive reconstruction and confirmation of any outstanding third-party redistribution rights. Historical releases and their version-specific DOIs remain unchanged.
 
 ---
 
