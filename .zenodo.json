@@ -7,7 +7,7 @@
     }
   ],
   "title": "PI-RAC: Reproducibility Archive for Partial Identification of Forecast Coverage and Comparative Efficiency Under Delayed and Informatively Missing Outcomes",
-  "description": "Research code and curated computational evidence for PI-RAC (algorithm version 0.9.2), a framework for partial identification of prediction-interval coverage and comparative interval scores under delayed and informatively missing outcomes. Includes sharp identification bounds, coverage-constrained sorting optimization, unresolved-risk coverage control, simulation and common-stream benchmark evidence, processed US Census BTOS inputs and scalability experiments. The archive is distributed in three parts with a checksum-verified reconstruction script. Targeted author-side replay reproduced 19 outputs; independent end-to-end reproduction has not been established. Original historical workbooks are withheld, first-publication numerical vintages remain unverified, and external benchmark adaptations are not exact canonical reproductions. Redistribution and licensing require author clearance; third-party components retain applicable rights.",
+  "description": "Research code and curated computational evidence for PI-RAC (algorithm version 0.9.2), a framework for partial identification of prediction-interval coverage and comparative interval scores under delayed and informatively missing outcomes. Includes sharp identification bounds, coverage-constrained sorting optimization, unresolved-risk coverage control, simulation and common-stream benchmark evidence, processed US Census BTOS inputs and scalability experiments. The archive is distributed in three parts with a checksum-verified reconstruction script. Targeted author-side replay reproduced 19 outputs; independent end-to-end reproduction has not been established. Original historical workbooks are withheld, first-publication numerical vintages remain unverified, and external benchmark adaptations are not exact canonical reproductions. Original PI-RAC software and associated author-owned documentation are released under the MIT License; third-party materials retain their applicable rights. Historical archive provenance notes remain applicable.",
   "version": "5.0.1",
   "upload_type": "software",
   "language": "eng",
@@ -20,5 +20,6 @@
     "online learning",
     "combinatorial optimization",
     "reproducible research"
-  ]
+  ],
+  "license": "mit"
 }
