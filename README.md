@@ -16,11 +16,33 @@ The theoretical framework provides sharp finite-population coverage and paired s
 
 In the internally frozen high-volatility moderate-MNAR simulation, protected calibration achieved 97.42% coverage but issued full-support intervals 80.16% of the time, failing the informativeness criterion. In retrospective US Census BTOS evaluation, population coverage bounds were 92.98–98.10%; paired coverage advantage over protected fixed calibration was 0.92–5.73 percentage points. Unconditional population score superiority was not identified. External adaptive conformal benchmarks are adaptations rather than exact canonical reproductions.
 
-The curated Stage 12D4A archive is prepared separately and remains subject to author rights and provenance clearance. It has not yet been uploaded to this repository. The new files above are a partial update, not the complete PI-RAC reproduction pipeline. The historical manuscript and figures remain excluded from this repository update. No new PI-RAC DOI has been verified.
+## PI-RAC reproducibility archive — multipart download
+
+The curated Stage 12D4A deposit candidate is now committed to this branch in three binary segments, each under the GitHub browser upload limit.
+
+- [Part 01](PI_RAC_reproducibility.zip.part01)
+- [Part 02](PI_RAC_reproducibility.zip.part02)
+- [Part 03](PI_RAC_reproducibility.zip.part03)
+- [Reconstruction script](reassemble.py)
+- [Download and reconstruction instructions](README_UPLOAD.md)
+
+Clone or download this repository, keep the three parts and reconstruction script in the same directory, and execute:
+
+```sh
+python reassemble.py
+```
+
+On Windows, `py reassemble.py` is an alternative. The script reconstructs `PI_RAC_reproducibility.zip`, checks the expected SHA-256 below and tests ZIP integrity. Extract the reconstructed ZIP and follow its internal README and verification instructions. Do not extract the individual parts as independent ZIPs.
+
+Expected reconstructed SHA-256: `caa35f168c978cef70b360a6bb170b75ae8d460c663e219bc350115b533c2806`.
+
+The local curated archive contained 402 members and 401 checksum-manifest entries. Targeted author-side replay reproduced 19 numerical and graphical outputs byte for byte. All three binary parts and the two accompanying text files are confirmed present in the GitHub commit history; a fresh-clone reconstruction of the uploaded bytes has not yet been performed. This is not independent end-to-end reproduction. The archive retains processed empirical inputs; the two original historical workbooks are withheld, their exact first-publication numerical vintages remain unverified, and exact canonical external benchmark reproduction is incomplete.
+
+The curated archive is subject to author rights and provenance clearance. The historical MIT license applies to the original licensed code, not automatically to every component of the new mixed-content archive. Consult the archive's rights and provenance documentation. No new PI-RAC DOI has been verified.
 
 ## Version history
 
-The existing v4.1.5 RAAC release and its DOI remain unchanged. The v5.0.0 tag was created before this PI-RAC file update; it should not be treated as containing the revised computational archive. Publish a subsequent version only after the complete intended files and citation metadata have been checked on the target commit.
+The existing v4.1.5 RAAC release and its DOI remain unchanged. The v5.0.0 tag was created before this PI-RAC file update; it should not be treated as containing the revised computational archive. The proposed corrected release is v5.0.1. Publish it from the updated main commit only after successful fresh-clone archive reconstruction and author clearance of redistribution and licensing. Historical releases and their version-specific DOIs remain unchanged.
 
 ---
 
