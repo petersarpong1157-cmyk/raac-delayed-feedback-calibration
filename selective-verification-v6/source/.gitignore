@@ -1,0 +1,11 @@
+*
+!*/
+!*.py
+!README.md
+!requirements.txt
+!SHA256SUMS.txt
+!audit.json
+!.gitignore
+!CITATION.cff
+!RELEASE_NOTES.md
+!RIGHTS_REVIEW.md

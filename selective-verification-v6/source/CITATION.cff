@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If using this software after release, please cite the version-specific deposited record."
+title: "When does selective outcome verification help? Comparative interval-score identification under missing outcomes"
+type: software
+authors:
+  - family-names: Sarpong
+    given-names: Peter
+    orcid: "https://orcid.org/0009-0000-0871-8285"
+version: "6.0.0"
+doi: "10.5281/zenodo.25306332"
