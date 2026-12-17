@@ -4,6 +4,12 @@
 
 This repository preserves the original RAAC benchmark and introduces PI-RAC (algorithm version 0.9.2), a major methodological revision for uncertainty quantification under delayed and informatively missing outcomes.
 
+## Latest computational update — Stage 13T15 (17 December 2026)
+
+The [eight-dataset selective-verification reproducibility package](selective-verification-v6/stage13t15/) is available separately from the historical releases. It contains code, source-acquisition instructions, aggregate outputs and reproducibility audits. All 49,800 retained metric records and 9,960 acquisition paths were checked against fresh same-environment model refits, with numerical agreement within tolerance. All 99 archive-member hashes were verified. The twelve uploaded archive segments have been read back and matched to their local originals.
+
+The manuscript PDF, raw source datasets and private author audit are not included. This update is a computational candidate, not journal publication or a new version-specific DOI. The earlier RAAC and PI-RAC releases below are preserved.
+
 ## PI-RAC: current repository update
 
 - [Publication algorithms](pi-rac/algorithms.md): coverage-constrained paired score identification and unresolved-risk coverage control.
